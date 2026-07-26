@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Database & Migration state
+*.db
+*.sqlite3
+
+# Environment variables / Secrets
+.env
+
+# Next.js / Node
+node_modules/
+.next/
+dist/
